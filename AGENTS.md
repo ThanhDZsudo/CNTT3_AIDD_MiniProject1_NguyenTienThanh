@@ -4,6 +4,7 @@
 - Chạy bộ test hợp đồng: `npm test`
 - Chạy thử trên bản sao dữ liệu (hôm nay 18/12/2026): `node scripts/try.js books`
 - Chạy thử nhiều lệnh nối nhau trên cùng bản sao: `node scripts/try.js borrow S03 BD05 + books`
+- Tìm nhanh đầu sách theo tên hoặc tác giả: `node scripts/try.js search du lieu`
 - Cú pháp chạy app trực tiếp (dùng với `APP_DATA` trong test): `node src/app.js <lệnh> [tham số]`
 
 ## Cấu trúc thư mục
