@@ -2,6 +2,7 @@
 // Hợp đồng các lệnh (kết quả in ra, câu lỗi, mã thoát): docs/contract.md.
 const { booksCommand } = require('./commands/books');
 const { borrowCommand } = require('./commands/borrow');
+const { returnCommand } = require('./commands/return');
 
 const USAGE = [
   'Cách dùng:',
@@ -14,6 +15,7 @@ const USAGE = [
 const COMMANDS = new Map([
   ['books', booksCommand],
   ['borrow', borrowCommand],
+  ['return', returnCommand],
 ]);
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['borrow', 'S03', 'BD05'].
