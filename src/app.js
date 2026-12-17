@@ -3,6 +3,7 @@
 const { booksCommand } = require('./commands/books');
 const { borrowCommand } = require('./commands/borrow');
 const { returnCommand } = require('./commands/return');
+const { overdueCommand } = require('./commands/overdue');
 
 const USAGE = [
   'Cách dùng:',
@@ -16,6 +17,7 @@ const COMMANDS = new Map([
   ['books', booksCommand],
   ['borrow', borrowCommand],
   ['return', returnCommand],
+  ['overdue', overdueCommand],
 ]);
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['borrow', 'S03', 'BD05'].
